@@ -8,7 +8,7 @@ const { Layout } = DefaultTheme;
 const images = [
   "/sukusyo.png",
   "/sukusyo2.png",
-  "/2026/jul_railway/laputa.webp",
+  "/2026/jul_railway/laputa/laputa.webp",
   "/2026/jul_railway/mineland.webp",
 ];
 
@@ -26,7 +26,7 @@ onMounted(() => {
       <img
         v-if="currentImage"
         :src="currentImage"
-        alt="ランダムに表示される画像"
+        alt="あっきーサーバーでのスクリーンショット"
         class="VPImage image-src"
       />
     </template>
